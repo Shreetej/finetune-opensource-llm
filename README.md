@@ -1,6 +1,6 @@
 # Fine-Tune an Open LLM on Your Own Data (Single GPU)
 
-Companion code for the Medium guide **"How a Small, Free AI Can Beat ChatGPT — at One Job You Care About."**
+Companion code for the Medium guide **"The Complete Guide to Fine-Tuning LLMs Locally (LoRA, QLoRA, Unsloth & Ollama)"**
 End to end: raw data → a QLoRA + LoRA fine-tune of a small open *instruct* model → evaluation → a model running locally in Ollama. Windows (WSL2) or Linux, one NVIDIA GPU.
 
 Two training paths are included:
