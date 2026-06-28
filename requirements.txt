@@ -1,0 +1,22 @@
+# Tested together on Python 3.12 with CUDA. Pinned to the versions this repo was
+# verified against (transformers 5.x / TRL 1.x are major releases — older tutorials
+# using 4.x/0.x APIs will NOT work with these).
+#
+# The Hugging Face path (train_hf_trl.py) was tested end-to-end against these.
+# torch must match your CUDA version — install it from pytorch.org, not here.
+
+transformers==5.12.1
+trl==1.7.0
+peft==0.19.1
+datasets==5.0.0
+accelerate==1.14.0
+
+# 4-bit QLoRA (NVIDIA GPU only). Skip if you only run the --no-4bit path.
+bitsandbytes
+
+# Evaluation metrics.
+scikit-learn
+
+# --- Way 1 (fast single-GPU path) ---
+# Unsloth has its own install flow; see https://unsloth.ai/docs
+# pip install unsloth

@@ -1,0 +1,22 @@
+# Training artifacts
+outputs/
+lora_adapter/
+merged_model/
+model/
+*.gguf
+checkpoint-*/
+
+# Generated splits (regenerate with prepare_data.py)
+data/train.jsonl
+data/test.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Models / caches
+*.safetensors
+.cache/

@@ -1,0 +1,46 @@
+{"messages": [{"role": "user", "content": "My invoice charged me twice this month and I want a refund for the duplicate."}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "I was billed for the Pro plan but I'm still on the free tier."}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "Can you send me a copy of last month's receipt for accounting?"}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "Why did my subscription price go up without warning?"}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "I cancelled last week but you still charged my card today."}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "How do I export all my data to a CSV file?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "Where do I find the setting to change my timezone?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "What's the process for inviting a teammate to my workspace?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "How can I set up two-factor authentication on my account?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "Is there a way to schedule reports to send automatically every Monday?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "The dashboard has been completely down since 9am, nothing loads."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "Your API is returning 503 errors for all of our requests right now."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "Is the service down? None of my team can log in this morning."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "Everything is timing out, looks like a total outage on your end."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "The export button does nothing when I click it — no download, no error."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "The chart shows the wrong totals after I filter by date range."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "When I save my profile, the changes revert after a refresh."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "The mobile app crashes every time I open the notifications tab."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "Numbers in the PDF report don't match what I see on screen."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "It would be great if you added a dark mode to the dashboard."}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "Please consider supporting Slack notifications in a future update."}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "Any chance you could add the ability to tag and filter by custom labels?"}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "I'd love an option to bulk-edit records instead of one at a time."}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "Can you add support for exporting to Google Sheets directly?"}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "I'm locked out of my account and the password reset email never arrives."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "I lost access to my authenticator app and can't log in anymore."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "My account says it's suspended but I don't know why."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "I need to transfer ownership of the workspace to a different email."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "The reset link says it has expired every time I click it."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "You double-charged my company card and I need one charge reversed."}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "How do I connect my account to the REST API with a token?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "All requests have been failing with gateway errors for 20 minutes."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "Sorting by name puts numbers before letters, which seems broken."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "Could you add a weekly email digest of account activity?"}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "Two-factor codes are being rejected even though they're correct."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "I upgraded but the new seats aren't showing on my invoice."}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "Where is the option to delete my old API keys?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "The site won't load at all, just a blank white screen for everyone."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "Uploaded images show as broken thumbnails in the gallery."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "Please add keyboard shortcuts for navigating between records."}, {"role": "assistant", "content": "feature_request"}]}
+{"messages": [{"role": "user", "content": "My login keeps saying 'user not found' but I've had this account for years."}, {"role": "assistant", "content": "account_access"}]}
+{"messages": [{"role": "user", "content": "I want to downgrade my plan but I'm not sure how billing will prorate."}, {"role": "assistant", "content": "billing_issue"}]}
+{"messages": [{"role": "user", "content": "How do I change the default currency shown in reports?"}, {"role": "assistant", "content": "how_to"}]}
+{"messages": [{"role": "user", "content": "Webhooks stopped firing entirely about an hour ago."}, {"role": "assistant", "content": "outage"}]}
+{"messages": [{"role": "user", "content": "The total at the bottom of the table is off by one row consistently."}, {"role": "assistant", "content": "bug_report"}]}
+{"messages": [{"role": "user", "content": "It would help to have a search bar inside the settings page."}, {"role": "assistant", "content": "feature_request"}]}
